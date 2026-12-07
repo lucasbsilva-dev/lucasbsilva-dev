@@ -10,7 +10,7 @@ Foi ali que decidi ir para o desenvolvimento. Hoje estudo Análise e Desenvolvim
 
 ## No que estou trabalhando
 
-**ASCEN Painel** — CRM multi-cliente que estou construindo para a ASCEN, agência de crescimento de Recife da qual sou sócio e responsável pela tecnologia. Cada cliente tem sua própria conta, e a agência acompanha todas pelo mesmo painel.
+**ASCEN Painel** — CRM multi-cliente que construí para a ASCEN, agência de crescimento de Recife da qual sou sócio e responsável pela tecnologia. Cada cliente tem sua própria conta, e a agência acompanha todas pelo mesmo painel.
 
 - Atendimento de WhatsApp e Instagram dentro do Painel, integrado às APIs oficiais da Meta (WhatsApp Cloud API e Instagram API)
 - Comentários em publicações viram leads automaticamente
