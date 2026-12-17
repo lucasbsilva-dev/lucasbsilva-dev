@@ -1,37 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Lucas Barbosa, desenvolvedor back-end em Recife">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Lucas Barbosa, desenvolvedor back-end em Recife, criador do ASCEN Painel">
+  <style>
+    .trilha{fill:none;stroke:#1b2431;stroke-width:2}
+    .base{fill:none;stroke:#263040;stroke-width:2}
+    .energia{fill:none;stroke:#2dd4bf;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:18 420;stroke-dashoffset:438;animation:corre 2.8s linear infinite}
+    .energia2{fill:none;stroke:#f5b041;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:14 300;stroke-dashoffset:314;animation:corre2 2.8s linear infinite}
+    .faisca{fill:none;stroke:#2dd4bf;stroke-width:1.6;opacity:.5;stroke-dasharray:6 160;animation:corre3 4.5s linear infinite}
+    @keyframes corre{to{stroke-dashoffset:0}}
+    @keyframes corre2{to{stroke-dashoffset:0}}
+    @keyframes corre3{from{stroke-dashoffset:166}to{stroke-dashoffset:0}}
+    .halo{fill:#2dd4bf;opacity:.10;transform-origin:905px 150px;animation:pulsa 2.8s ease-in-out infinite}
+    @keyframes pulsa{0%,100%{opacity:.06;transform:scale(1)}50%{opacity:.22;transform:scale(1.18)}}
+    .nucleo{animation:brilho 2.8s ease-in-out infinite}
+    @keyframes brilho{0%,100%{fill:#2dd4bf}50%{fill:#f5b041}}
+    .lead{animation:anda 7s cubic-bezier(.65,0,.35,1) infinite}
+    @keyframes anda{0%,12%{transform:translate(0,0)}30%,45%{transform:translate(62px,0)}63%,100%{transform:translate(124px,0)}}
+    .lead-fundo{animation:ganha 7s linear infinite}
+    @keyframes ganha{0%,60%{fill:#0d1117;stroke:#263040}66%,100%{fill:#2dd4bf;stroke:#2dd4bf}}
+    .ponto{animation:pisca 2.8s ease-in-out infinite}
+    @keyframes pisca{0%,100%{opacity:.35}50%{opacity:1}}
+    .digitando circle{animation:pula 1.2s ease-in-out infinite}
+    .digitando circle:nth-child(2){animation-delay:.15s}
+    .digitando circle:nth-child(3){animation-delay:.3s}
+    @keyframes pula{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-3px)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
   <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="#111823" stroke="#263040"/>
-  <g stroke="#1b2431" stroke-width="1"><line x1="640" y1="20" x2="640" y2="280"/><line x1="688" y1="20" x2="688" y2="280"/><line x1="736" y1="20" x2="736" y2="280"/><line x1="784" y1="20" x2="784" y2="280"/><line x1="832" y1="20" x2="832" y2="280"/><line x1="880" y1="20" x2="880" y2="280"/><line x1="928" y1="20" x2="928" y2="280"/><line x1="976" y1="20" x2="976" y2="280"/><line x1="1024" y1="20" x2="1024" y2="280"/><line x1="1072" y1="20" x2="1072" y2="280"/><line x1="1120" y1="20" x2="1120" y2="280"/><line x1="1168" y1="20" x2="1168" y2="280"/></g>
+  <path d="M 640 40 H 700 V 70 H 760" class="trilha"/><path d="M 640 262 H 720 V 236 H 820" class="trilha"/><path d="M 905 20 V 70" class="trilha"/><path d="M 905 280 V 236" class="trilha"/><path d="M 1180 40 H 1150 V 60" class="trilha"/><path d="M 1180 262 H 1120" class="trilha"/>
+  <path d="M 640 40 H 700 V 70 H 760" class="faisca" style="animation-delay:0s"/><path d="M 640 262 H 720 V 236 H 820" class="faisca" style="animation-delay:0.7s"/><path d="M 905 20 V 70" class="faisca" style="animation-delay:1.4s"/><path d="M 905 280 V 236" class="faisca" style="animation-delay:2.0999999999999996s"/><path d="M 1180 40 H 1150 V 60" class="faisca" style="animation-delay:2.8s"/><path d="M 1180 262 H 1120" class="faisca" style="animation-delay:3.5s"/>
+
   <text x="56" y="78" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2dd4bf" font-weight="600">@lucasbsilva-dev</text>
-  <circle cx="232" cy="72" r="3.5" fill="#f5b041"/>
+  <circle cx="232" cy="72" r="3.5" fill="#f5b041" class="ponto"/>
   <text x="246" y="78" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b98a8" letter-spacing="2" font-weight="600">RECIFE, PE</text>
   <text x="54" y="148" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="700" fill="#e6edf3">Lucas Barbosa</text>
   <text x="56" y="192" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="23" fill="#8b98a8">Back-end Java · criador do ASCEN Painel</text>
   <rect x="56" y="222" width="64" height="5" rx="2.5" fill="#2dd4bf"/>
   <rect x="128" y="222" width="28" height="5" rx="2.5" fill="#f5b041"/>
-  <rect x="730" y="70" width="150" height="36" rx="12" fill="#0d1117" stroke="#263040"/>
-  <text x="744" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">Oi! Quanto custa?</text>
-  <rect x="760" y="122" width="160" height="36" rx="12" fill="#2dd4bf" stroke="#263040"/>
-  <text x="774" y="145" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0d1117">Te mando agora 👇</text>
-  <rect x="740" y="174" width="110" height="36" rx="12" fill="#0d1117" stroke="#263040"/>
-  <text x="754" y="197" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">Fechado!</text>
-  <path d="M 928 140 C 940 140 945 140 955 140" stroke="#f5b041" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
-  <path d="M 950 133 L 960 140 L 950 147" stroke="#f5b041" stroke-width="2.5" fill="none"/>
-  <text x="1002" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8b98a8">Novo</text>
-  <rect x="975" y="74" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
-  <rect x="983" y="84" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
-  <rect x="983" y="94" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/><rect x="975" y="118" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
-  <rect x="983" y="128" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
-  <rect x="983" y="138" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/><rect x="975" y="162" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
-  <rect x="983" y="172" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
-  <rect x="983" y="182" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/>
-  <text x="1068" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8b98a8">Contato</text>
-  <rect x="1041" y="74" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
-  <rect x="1049" y="84" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
-  <rect x="1049" y="94" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/><rect x="1041" y="118" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
-  <rect x="1049" y="128" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
-  <rect x="1049" y="138" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/>
-  <text x="1134" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8b98a8">Ganho</text>
-  <rect x="1107" y="74" width="54" height="36" rx="7" fill="#2dd4bf" stroke="#2dd4bf"/>
-  <rect x="1115" y="84" width="30" height="5" rx="2.5" fill="#0d1117" opacity=".8"/>
-  <rect x="1115" y="94" width="20" height="5" rx="2.5" fill="#0d1117" opacity=".45"/>
+
+  <path d="M 742 92 H 790 V 127 H 860" class="base"/><path d="M 742 150 H 802 V 150 H 860" class="base"/><path d="M 742 208 H 814 V 173 H 860" class="base"/>
+  <path d="M 950 132 H 975 V 92 H 1000" class="base"/><path d="M 950 168 H 975 V 210 H 1000" class="base"/>
+  <path d="M 742 92 H 790 V 127 H 860" class="energia" style="animation-delay:0s"/><path d="M 742 150 H 802 V 150 H 860" class="energia" style="animation-delay:0.45s"/><path d="M 742 208 H 814 V 173 H 860" class="energia" style="animation-delay:0.9s"/>
+  <path d="M 950 132 H 975 V 92 H 1000" class="energia2" style="animation-delay:1.2s"/><path d="M 950 168 H 975 V 210 H 1000" class="energia2" style="animation-delay:1.7s"/>
+
+  <rect x="650" y="77" width="92" height="30" rx="15" fill="#0d1117" stroke="#263040"/>
+  <circle cx="666" cy="92" r="4" fill="#2dd4bf" class="ponto" style="animation-delay:0s"/>
+  <text x="676" y="97" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e6edf3">WhatsApp</text>
+  <rect x="650" y="135" width="92" height="30" rx="15" fill="#0d1117" stroke="#263040"/>
+  <circle cx="666" cy="150" r="4" fill="#2dd4bf" class="ponto" style="animation-delay:0.45s"/>
+  <text x="676" y="155" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e6edf3">Instagram</text>
+  <rect x="650" y="193" width="92" height="30" rx="15" fill="#0d1117" stroke="#263040"/>
+  <circle cx="666" cy="208" r="4" fill="#f5b041" class="ponto" style="animation-delay:0.9s"/>
+  <text x="676" y="213" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#e6edf3">Site</text>
+
+  <rect x="846" y="91" width="118" height="118" rx="22" class="halo"/>
+  <rect x="853" y="123" width="7" height="4" fill="#8b98a8"/><rect x="950" y="123" width="7" height="4" fill="#8b98a8"/><rect x="878" y="98" width="4" height="7" fill="#8b98a8"/><rect x="878" y="195" width="4" height="7" fill="#8b98a8"/><rect x="853" y="141" width="7" height="4" fill="#8b98a8"/><rect x="950" y="141" width="7" height="4" fill="#8b98a8"/><rect x="896" y="98" width="4" height="7" fill="#8b98a8"/><rect x="896" y="195" width="4" height="7" fill="#8b98a8"/><rect x="853" y="159" width="7" height="4" fill="#8b98a8"/><rect x="950" y="159" width="7" height="4" fill="#8b98a8"/><rect x="914" y="98" width="4" height="7" fill="#8b98a8"/><rect x="914" y="195" width="4" height="7" fill="#8b98a8"/><rect x="853" y="177" width="7" height="4" fill="#8b98a8"/><rect x="950" y="177" width="7" height="4" fill="#8b98a8"/><rect x="932" y="98" width="4" height="7" fill="#8b98a8"/><rect x="932" y="195" width="4" height="7" fill="#8b98a8"/>
+  <rect x="860" y="105" width="90" height="90" rx="14" fill="#0d1117" stroke="#2dd4bf" stroke-width="2"/>
+  <rect x="872" y="117" width="66" height="66" rx="9" fill="none" stroke="#263040"/>
+  <text x="905" y="152" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="1.5" fill="#e6edf3">ASCEN</text>
+  <rect x="889" y="162" width="32" height="4" rx="2" class="nucleo"/>
+
+  <text x="1025" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8b98a8">Novo</text>
+  <rect x="996" y="70" width="58" height="160" rx="9" fill="none" stroke="#1b2431"/>
+  <text x="1087" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8b98a8">Contato</text>
+  <rect x="1058" y="70" width="58" height="160" rx="9" fill="none" stroke="#1b2431"/>
+  <text x="1149" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8b98a8">Ganho</text>
+  <rect x="1120" y="70" width="58" height="160" rx="9" fill="none" stroke="#1b2431"/>
+  <rect x="1000" y="160" width="50" height="34" rx="7" fill="#0d1117" stroke="#263040"/>
+  <rect x="1062" y="122" width="50" height="34" rx="7" fill="#0d1117" stroke="#263040"/>
+  <rect x="1124" y="122" width="50" height="34" rx="7" fill="#2dd4bf" opacity=".35"/>
+  <g class="lead">
+    <rect x="1000" y="78" width="50" height="34" rx="7" class="lead-fundo" stroke-width="1"/>
+    <rect x="1008" y="87" width="28" height="5" rx="2.5" fill="#8b98a8"/>
+    <g class="digitando" fill="#8b98a8"><circle cx="1011" cy="101" r="2"/><circle cx="1018" cy="101" r="2"/><circle cx="1025" cy="101" r="2"/></g>
+  </g>
 </svg>

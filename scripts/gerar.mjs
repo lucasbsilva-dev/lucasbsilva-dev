@@ -46,40 +46,109 @@ async function contribuicoes() {
 }
 
 // ---------- Faixa do topo ----------
+// Animada só com CSS dentro do SVG (o GitHub mostra o SVG como imagem, sem script).
 function banner(t) {
   const W = 1200, H = 300;
-  const bolhas = [
-    { x: 730, y: 70, w: 150, txt: 'Oi! Quanto custa?', lado: 'e' },
-    { x: 760, y: 122, w: 160, txt: 'Te mando agora 👇', lado: 'd' },
-    { x: 740, y: 174, w: 110, txt: 'Fechado!', lado: 'e' },
+  const chip = { x: 860, y: 105, l: 90 };
+  const cx = chip.x + chip.l / 2, cy = chip.y + chip.l / 2;
+  const entradas = [
+    { nome: 'WhatsApp', y: 92 },
+    { nome: 'Instagram', y: 150 },
+    { nome: 'Site', y: 208 },
   ];
+  // Linhas de entrada: do canal até um pino do chip.
+  const linhasEntrada = entradas.map((e, i) => {
+    const py = chip.y + 22 + i * 23;
+    const meio = 790 + i * 12;
+    return `M 742 ${e.y} H ${meio} V ${py} H ${chip.x}`;
+  });
+  // Linhas de saída: do chip até as colunas do funil.
   const colunas = [
-    { x: 975, nome: 'Novo', n: 3 },
-    { x: 1041, nome: 'Contato', n: 2 },
-    { x: 1107, nome: 'Ganho', n: 1, ganho: true },
+    { x: 1000, nome: 'Novo' },
+    { x: 1062, nome: 'Contato' },
+    { x: 1124, nome: 'Ganho' },
   ];
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Lucas Barbosa, desenvolvedor back-end em Recife">
+  const linhasSaida = [
+    `M ${chip.x + chip.l} ${cy - 18} H 975 V 92 H 1000`,
+    `M ${chip.x + chip.l} ${cy + 18} H 975 V 210 H 1000`,
+  ];
+  // Trilhas de fundo, como num circuito.
+  const trilhas = [
+    'M 640 40 H 700 V 70 H 760', 'M 640 262 H 720 V 236 H 820', 'M 905 20 V 70',
+    'M 905 280 V 236', 'M 1180 40 H 1150 V 60', 'M 1180 262 H 1120',
+  ];
+  const linha = (d, i, cls, atraso) =>
+    `<path d="${d}" class="${cls}" style="animation-delay:${atraso}s"/>`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Lucas Barbosa, desenvolvedor back-end em Recife, criador do ASCEN Painel">
+  <style>
+    .trilha{fill:none;stroke:${t.grade};stroke-width:2}
+    .base{fill:none;stroke:${t.borda};stroke-width:2}
+    .energia{fill:none;stroke:${t.destaque};stroke-width:2.6;stroke-linecap:round;stroke-dasharray:18 420;stroke-dashoffset:438;animation:corre 2.8s linear infinite}
+    .energia2{fill:none;stroke:${t.destaque2};stroke-width:2.6;stroke-linecap:round;stroke-dasharray:14 300;stroke-dashoffset:314;animation:corre2 2.8s linear infinite}
+    .faisca{fill:none;stroke:${t.destaque};stroke-width:1.6;opacity:.5;stroke-dasharray:6 160;animation:corre3 4.5s linear infinite}
+    @keyframes corre{to{stroke-dashoffset:0}}
+    @keyframes corre2{to{stroke-dashoffset:0}}
+    @keyframes corre3{from{stroke-dashoffset:166}to{stroke-dashoffset:0}}
+    .halo{fill:${t.destaque};opacity:.10;transform-origin:${cx}px ${cy}px;animation:pulsa 2.8s ease-in-out infinite}
+    @keyframes pulsa{0%,100%{opacity:.06;transform:scale(1)}50%{opacity:.22;transform:scale(1.18)}}
+    .nucleo{animation:brilho 2.8s ease-in-out infinite}
+    @keyframes brilho{0%,100%{fill:${t.destaque}}50%{fill:${t.destaque2}}}
+    .lead{animation:anda 7s cubic-bezier(.65,0,.35,1) infinite}
+    @keyframes anda{0%,12%{transform:translate(0,0)}30%,45%{transform:translate(62px,0)}63%,100%{transform:translate(124px,0)}}
+    .lead-fundo{animation:ganha 7s linear infinite}
+    @keyframes ganha{0%,60%{fill:${t.fundo};stroke:${t.borda}}66%,100%{fill:${t.destaque};stroke:${t.destaque}}}
+    .ponto{animation:pisca 2.8s ease-in-out infinite}
+    @keyframes pisca{0%,100%{opacity:.35}50%{opacity:1}}
+    .digitando circle{animation:pula 1.2s ease-in-out infinite}
+    .digitando circle:nth-child(2){animation-delay:.15s}
+    .digitando circle:nth-child(3){animation-delay:.3s}
+    @keyframes pula{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-3px)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="${t.cartao}" stroke="${t.borda}"/>
-  <g stroke="${t.grade}" stroke-width="1">${Array.from({ length: 12 }, (_, i) => `<line x1="${640 + i * 48}" y1="20" x2="${640 + i * 48}" y2="280"/>`).join('')}</g>
+  ${trilhas.map((d) => `<path d="${d}" class="trilha"/>`).join('')}
+  ${trilhas.map((d, i) => linha(d, i, 'faisca', i * 0.7)).join('')}
+
   <text x="56" y="78" font-family="${FONTE}" font-size="17" fill="${t.destaque}" font-weight="600">@${LOGIN}</text>
-  <circle cx="232" cy="72" r="3.5" fill="${t.destaque2}"/>
+  <circle cx="232" cy="72" r="3.5" fill="${t.destaque2}" class="ponto"/>
   <text x="246" y="78" font-family="${FONTE}" font-size="14" fill="${t.suave}" letter-spacing="2" font-weight="600">RECIFE, PE</text>
   <text x="54" y="148" font-family="${FONTE}" font-size="58" font-weight="700" fill="${t.texto}">Lucas Barbosa</text>
   <text x="56" y="192" font-family="${FONTE}" font-size="23" fill="${t.suave}">Back-end Java · criador do ASCEN Painel</text>
   <rect x="56" y="222" width="64" height="5" rx="2.5" fill="${t.destaque}"/>
   <rect x="128" y="222" width="28" height="5" rx="2.5" fill="${t.destaque2}"/>
-  ${bolhas.map((b) => {
-    const cor = b.lado === 'd' ? t.destaque : t.fundo;
-    const tx = b.lado === 'd' ? t.fundo : t.texto;
-    return `<rect x="${b.x}" y="${b.y}" width="${b.w}" height="36" rx="12" fill="${cor}" stroke="${t.borda}"/>
-  <text x="${b.x + 14}" y="${b.y + 23}" font-family="${FONTE}" font-size="14" fill="${tx}">${esc(b.txt)}</text>`;
-  }).join('\n  ')}
-  <path d="M 928 140 C 940 140 945 140 955 140" stroke="${t.destaque2}" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
-  <path d="M 950 133 L 960 140 L 950 147" stroke="${t.destaque2}" stroke-width="2.5" fill="none"/>
-  ${colunas.map((c) => `<text x="${c.x + 27}" y="62" text-anchor="middle" font-family="${FONTE}" font-size="11" fill="${t.suave}">${c.nome}</text>
-  ${Array.from({ length: c.n }, (_, i) => `<rect x="${c.x}" y="${74 + i * 44}" width="54" height="36" rx="7" fill="${c.ganho ? t.destaque : t.fundo}" stroke="${c.ganho ? t.destaque : t.borda}"/>
-  <rect x="${c.x + 8}" y="${84 + i * 44}" width="30" height="5" rx="2.5" fill="${c.ganho ? t.fundo : t.suave}" opacity=".8"/>
-  <rect x="${c.x + 8}" y="${94 + i * 44}" width="20" height="5" rx="2.5" fill="${c.ganho ? t.fundo : t.suave}" opacity=".45"/>`).join('')}`).join('\n  ')}
+
+  ${linhasEntrada.map((d) => `<path d="${d}" class="base"/>`).join('')}
+  ${linhasSaida.map((d) => `<path d="${d}" class="base"/>`).join('')}
+  ${linhasEntrada.map((d, i) => linha(d, i, 'energia', i * 0.45)).join('')}
+  ${linhasSaida.map((d, i) => linha(d, i, 'energia2', 1.2 + i * 0.5)).join('')}
+
+  ${entradas.map((e, i) => `<rect x="650" y="${e.y - 15}" width="92" height="30" rx="15" fill="${t.fundo}" stroke="${t.borda}"/>
+  <circle cx="666" cy="${e.y}" r="4" fill="${i === 2 ? t.destaque2 : t.destaque}" class="ponto" style="animation-delay:${i * 0.45}s"/>
+  <text x="676" y="${e.y + 5}" font-family="${FONTE}" font-size="13" fill="${t.texto}">${e.nome}</text>`).join('\n  ')}
+
+  <rect x="${chip.x - 14}" y="${chip.y - 14}" width="${chip.l + 28}" height="${chip.l + 28}" rx="22" class="halo"/>
+  ${[0, 1, 2, 3].map((i) => {
+    const p = chip.y + 18 + i * 18;
+    const q = chip.x + 18 + i * 18;
+    return `<rect x="${chip.x - 7}" y="${p}" width="7" height="4" fill="${t.suave}"/><rect x="${chip.x + chip.l}" y="${p}" width="7" height="4" fill="${t.suave}"/>` +
+      `<rect x="${q}" y="${chip.y - 7}" width="4" height="7" fill="${t.suave}"/><rect x="${q}" y="${chip.y + chip.l}" width="4" height="7" fill="${t.suave}"/>`;
+  }).join('')}
+  <rect x="${chip.x}" y="${chip.y}" width="${chip.l}" height="${chip.l}" rx="14" fill="${t.fundo}" stroke="${t.destaque}" stroke-width="2"/>
+  <rect x="${chip.x + 12}" y="${chip.y + 12}" width="${chip.l - 24}" height="${chip.l - 24}" rx="9" fill="none" stroke="${t.borda}"/>
+  <text x="${cx}" y="${cy + 2}" text-anchor="middle" font-family="${FONTE}" font-size="17" font-weight="800" letter-spacing="1.5" fill="${t.texto}">ASCEN</text>
+  <rect x="${cx - 16}" y="${cy + 12}" width="32" height="4" rx="2" class="nucleo"/>
+
+  ${colunas.map((c) => `<text x="${c.x + 25}" y="62" text-anchor="middle" font-family="${FONTE}" font-size="11" fill="${t.suave}">${c.nome}</text>
+  <rect x="${c.x - 4}" y="70" width="58" height="160" rx="9" fill="none" stroke="${t.grade}"/>`).join('\n  ')}
+  <rect x="1000" y="160" width="50" height="34" rx="7" fill="${t.fundo}" stroke="${t.borda}"/>
+  <rect x="1062" y="122" width="50" height="34" rx="7" fill="${t.fundo}" stroke="${t.borda}"/>
+  <rect x="1124" y="122" width="50" height="34" rx="7" fill="${t.destaque}" opacity=".35"/>
+  <g class="lead">
+    <rect x="1000" y="78" width="50" height="34" rx="7" class="lead-fundo" stroke-width="1"/>
+    <rect x="1008" y="87" width="28" height="5" rx="2.5" fill="${t.suave}"/>
+    <g class="digitando" fill="${t.suave}"><circle cx="1011" cy="101" r="2"/><circle cx="1018" cy="101" r="2"/><circle cx="1025" cy="101" r="2"/></g>
+  </g>
 </svg>`;
 }
 
@@ -117,7 +186,7 @@ function grafico3d(t, cal) {
         ordem: -w * 10 + d,
         svg: `<polygon points="${P([a0, a3, sobe(a3), sobe(a0)])}" fill="${escurecer(cor, 0.62)}"/>` +
           `<polygon points="${P([a3, a2, sobe(a2), sobe(a3)])}" fill="${escurecer(cor, 0.8)}"/>` +
-          `<polygon points="${P([sobe(a0), sobe(a1), sobe(a2), sobe(a3)])}" fill="${cor}"><title>${dataBr(dia.date)}: ${dia.contributionCount}</title></polygon>`,
+          `<polygon points="${P([sobe(a0), sobe(a1), sobe(a2), sobe(a3)])}" fill="${cor}"${dia.contributionCount ? ` class="topo" style="animation-delay:${(w * 0.11).toFixed(2)}s"` : ''}><title>${dataBr(dia.date)}: ${dia.contributionCount}</title></polygon>`,
       });
     });
   }
@@ -142,7 +211,12 @@ function grafico3d(t, cal) {
 
   const inicio = dias[0].date, fim = dias[dias.length - 1].date;
   const legenda = t.niveis.map((c, i) => `<rect x="${812 + i * 20}" y="430" width="14" height="14" rx="3" fill="${c}"/>`).join('');
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${milhar(cal.totalContributions)} contribuições de ${dataBr(inicio)} a ${dataBr(fim)}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${milhar(cal.totalContributions)} contribuições nos últimos 12 meses, até ${dataBr(fim)}">
+  <style>
+    .topo{animation:onda 5s ease-in-out infinite}
+    @keyframes onda{0%,30%,100%{filter:none}12%{filter:brightness(1.5)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="${t.cartao}" stroke="${t.borda}"/>
   <text x="44" y="78" font-family="${FONTE}" font-size="50" font-weight="700" fill="${t.texto}">${milhar(cal.totalContributions)}</text>
   <text x="46" y="108" font-family="${FONTE}" font-size="19" fill="${t.destaque}">contribuições nos últimos 12 meses</text>
@@ -174,7 +248,17 @@ function cartaoCrm(t, n) {
   ];
   const col = (W - 88) / 4;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="ASCEN Painel: ${n.prs} pull requests, ${n.testes} classes de teste">
+  <style>
+    .fluxo{animation:anda 1.2s linear infinite}
+    @keyframes anda{to{stroke-dashoffset:-18}}
+    .pulso{stroke-dasharray:60 2000;stroke-dashoffset:60;animation:viaja 3.6s cubic-bezier(.5,0,.5,1) infinite}
+    @keyframes viaja{to{stroke-dashoffset:-860}}
+    .anel{fill:none;stroke:${t.destaque2};stroke-width:2;transform-origin:${W - 80}px 252px;animation:anel 2.4s ease-out infinite}
+    @keyframes anel{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="${t.cartao}" stroke="${t.borda}"/>
+  <circle cx="${W - 80}" cy="252" r="9" class="anel"/>
   ${numeros.map(([v, a, b], i) => {
     const x = 44 + i * col;
     return `${i ? `<line x1="${x - 18}" y1="40" x2="${x - 18}" y2="140" stroke="${t.borda}"/>` : ''}
@@ -184,7 +268,8 @@ function cartaoCrm(t, n) {
   }).join('\n  ')}
   <text x="44" y="200" font-family="${FONTE}" font-size="15" font-weight="600" fill="${t.texto}">Do primeiro commit à aprovação da Meta em 2 meses</text>
   <line x1="60" y1="252" x2="${W - 80}" y2="252" stroke="${t.borda}" stroke-width="3"/>
-  <line x1="60" y1="252" x2="${W - 80}" y2="252" stroke="${t.destaque}" stroke-width="3" stroke-dasharray="2 7"/>
+  <line x1="60" y1="252" x2="${W - 80}" y2="252" stroke="${t.destaque}" stroke-width="3" stroke-dasharray="2 7" class="fluxo"/>
+  <line x1="60" y1="252" x2="${W - 80}" y2="252" stroke="${t.destaque}" stroke-width="4" stroke-linecap="round" class="pulso"/>
   ${marcos.map(([d, txt], i) => {
     const x = 60 + i * ((W - 140) / 3);
     const ultimo = i === marcos.length - 1;
