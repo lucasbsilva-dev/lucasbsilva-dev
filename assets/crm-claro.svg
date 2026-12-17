@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="ASCEN Painel: 130 pull requests, 198 classes de teste">
+  <rect x="0.5" y="0.5" width="999" height="329" rx="18" fill="#f6f8fa" stroke="#d0d7de"/>
+  
+  <text x="44" y="88" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#1f2328">130</text>
+  <text x="44" y="116" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0d9488">pull requests</text>
+  <text x="44" y="137" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">revisados e mesclados</text>
+  <line x1="254" y1="40" x2="254" y2="140" stroke="#d0d7de"/>
+  <text x="272" y="88" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#1f2328">198</text>
+  <text x="272" y="116" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0d9488">classes de teste</text>
+  <text x="272" y="137" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">Java, com Postgres real</text>
+  <line x1="482" y1="40" x2="482" y2="140" stroke="#d0d7de"/>
+  <text x="500" y="88" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#1f2328">45</text>
+  <text x="500" y="116" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0d9488">fluxos ponta a ponta</text>
+  <text x="500" y="137" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">Playwright, PC e celular</text>
+  <line x1="710" y1="40" x2="710" y2="140" stroke="#d0d7de"/>
+  <text x="728" y="88" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" fill="#1f2328">113</text>
+  <text x="728" y="116" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#0d9488">migrações</text>
+  <text x="728" y="137" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">sem parar a produção</text>
+  <text x="44" y="200" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2328">Do primeiro commit à aprovação da Meta em 2 meses</text>
+  <line x1="60" y1="252" x2="920" y2="252" stroke="#d0d7de" stroke-width="3"/>
+  <line x1="60" y1="252" x2="920" y2="252" stroke="#0d9488" stroke-width="3" stroke-dasharray="2 7"/>
+  <circle cx="60" cy="252" r="7" fill="#0d9488" stroke="#f6f8fa" stroke-width="3"/>
+  <text x="60" y="236" text-anchor="start" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">16/10</text>
+  <text x="60" y="284" text-anchor="start" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">primeiro commit</text>
+  <circle cx="346.6666666666667" cy="252" r="7" fill="#0d9488" stroke="#f6f8fa" stroke-width="3"/>
+  <text x="346.6666666666667" y="236" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">28/10</text>
+  <text x="346.6666666666667" y="284" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">no ar, com backup</text>
+  <circle cx="633.3333333333334" cy="252" r="7" fill="#0d9488" stroke="#f6f8fa" stroke-width="3"/>
+  <text x="633.3333333333334" y="236" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">18/11</text>
+  <text x="633.3333333333334" y="284" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">empresa verificada na Meta</text>
+  <circle cx="920" cy="252" r="9" fill="#b7791f" stroke="#f6f8fa" stroke-width="3"/>
+  <text x="920" y="236" text-anchor="end" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">16/12</text>
+  <text x="920" y="284" text-anchor="end" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">app aprovado pela Meta</text>
+</svg>

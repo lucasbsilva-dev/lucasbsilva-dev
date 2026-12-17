@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Lucas Barbosa, desenvolvedor back-end em Recife">
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="#111823" stroke="#263040"/>
+  <g stroke="#1b2431" stroke-width="1"><line x1="640" y1="20" x2="640" y2="280"/><line x1="688" y1="20" x2="688" y2="280"/><line x1="736" y1="20" x2="736" y2="280"/><line x1="784" y1="20" x2="784" y2="280"/><line x1="832" y1="20" x2="832" y2="280"/><line x1="880" y1="20" x2="880" y2="280"/><line x1="928" y1="20" x2="928" y2="280"/><line x1="976" y1="20" x2="976" y2="280"/><line x1="1024" y1="20" x2="1024" y2="280"/><line x1="1072" y1="20" x2="1072" y2="280"/><line x1="1120" y1="20" x2="1120" y2="280"/><line x1="1168" y1="20" x2="1168" y2="280"/></g>
+  <text x="56" y="78" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#2dd4bf" font-weight="600">@lucasbsilva-dev</text>
+  <circle cx="232" cy="72" r="3.5" fill="#f5b041"/>
+  <text x="246" y="78" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8b98a8" letter-spacing="2" font-weight="600">RECIFE, PE</text>
+  <text x="54" y="148" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="700" fill="#e6edf3">Lucas Barbosa</text>
+  <text x="56" y="192" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="23" fill="#8b98a8">Back-end Java · criador do ASCEN Painel</text>
+  <rect x="56" y="222" width="64" height="5" rx="2.5" fill="#2dd4bf"/>
+  <rect x="128" y="222" width="28" height="5" rx="2.5" fill="#f5b041"/>
+  <rect x="730" y="70" width="150" height="36" rx="12" fill="#0d1117" stroke="#263040"/>
+  <text x="744" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">Oi! Quanto custa?</text>
+  <rect x="760" y="122" width="160" height="36" rx="12" fill="#2dd4bf" stroke="#263040"/>
+  <text x="774" y="145" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#0d1117">Te mando agora 👇</text>
+  <rect x="740" y="174" width="110" height="36" rx="12" fill="#0d1117" stroke="#263040"/>
+  <text x="754" y="197" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e6edf3">Fechado!</text>
+  <path d="M 928 140 C 940 140 945 140 955 140" stroke="#f5b041" stroke-width="2.5" fill="none" stroke-dasharray="5 5"/>
+  <path d="M 950 133 L 960 140 L 950 147" stroke="#f5b041" stroke-width="2.5" fill="none"/>
+  <text x="1002" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8b98a8">Novo</text>
+  <rect x="975" y="74" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
+  <rect x="983" y="84" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
+  <rect x="983" y="94" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/><rect x="975" y="118" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
+  <rect x="983" y="128" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
+  <rect x="983" y="138" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/><rect x="975" y="162" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
+  <rect x="983" y="172" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
+  <rect x="983" y="182" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/>
+  <text x="1068" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8b98a8">Contato</text>
+  <rect x="1041" y="74" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
+  <rect x="1049" y="84" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
+  <rect x="1049" y="94" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/><rect x="1041" y="118" width="54" height="36" rx="7" fill="#0d1117" stroke="#263040"/>
+  <rect x="1049" y="128" width="30" height="5" rx="2.5" fill="#8b98a8" opacity=".8"/>
+  <rect x="1049" y="138" width="20" height="5" rx="2.5" fill="#8b98a8" opacity=".45"/>
+  <text x="1134" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#8b98a8">Ganho</text>
+  <rect x="1107" y="74" width="54" height="36" rx="7" fill="#2dd4bf" stroke="#2dd4bf"/>
+  <rect x="1115" y="84" width="30" height="5" rx="2.5" fill="#0d1117" opacity=".8"/>
+  <rect x="1115" y="94" width="20" height="5" rx="2.5" fill="#0d1117" opacity=".45"/>
+</svg>
