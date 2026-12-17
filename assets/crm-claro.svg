@@ -31,15 +31,11 @@
   <line x1="60" y1="252" x2="920" y2="252" stroke="#0d9488" stroke-width="3" stroke-dasharray="2 7" class="fluxo"/>
   <line x1="60" y1="252" x2="920" y2="252" stroke="#0d9488" stroke-width="4" stroke-linecap="round" class="pulso"/>
   <circle cx="60" cy="252" r="7" fill="#0d9488" stroke="#f6f8fa" stroke-width="3"/>
-  <text x="60" y="236" text-anchor="start" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">16/10</text>
   <text x="60" y="284" text-anchor="start" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">primeiro commit</text>
   <circle cx="346.6666666666667" cy="252" r="7" fill="#0d9488" stroke="#f6f8fa" stroke-width="3"/>
-  <text x="346.6666666666667" y="236" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">28/10</text>
   <text x="346.6666666666667" y="284" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">no ar, com backup</text>
   <circle cx="633.3333333333334" cy="252" r="7" fill="#0d9488" stroke="#f6f8fa" stroke-width="3"/>
-  <text x="633.3333333333334" y="236" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">18/11</text>
   <text x="633.3333333333334" y="284" text-anchor="middle" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">empresa verificada na Meta</text>
   <circle cx="920" cy="252" r="9" fill="#b7791f" stroke="#f6f8fa" stroke-width="3"/>
-  <text x="920" y="236" text-anchor="end" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2328">16/12</text>
   <text x="920" y="284" text-anchor="end" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">app aprovado pela Meta</text>
 </svg>

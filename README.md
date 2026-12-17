@@ -18,7 +18,7 @@ Antes do código, foram dois anos no suporte de TI da Secretaria de Educação d
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/crm-claro.svg">
-  <img alt="130 pull requests, 198 classes de teste, 45 fluxos ponta a ponta e 113 migrações; do primeiro commit em 16/10 à aprovação do app pela Meta em 16/12" src="assets/crm-escuro.svg" width="100%">
+  <img alt="130 pull requests, 198 classes de teste, 45 fluxos ponta a ponta e 113 migrações; do primeiro commit à aprovação do app pela Meta em 2 meses" src="assets/crm-escuro.svg" width="100%">
 </picture>
 
 CRM para empresas que vendem pelo WhatsApp e pelo Instagram: cada empresa tem a própria conta, isolada das outras, e a equipe atende tudo num lugar só.

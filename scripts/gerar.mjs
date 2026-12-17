@@ -274,7 +274,6 @@ function cartaoCrm(t, n) {
     const x = 60 + i * ((W - 140) / 3);
     const ultimo = i === marcos.length - 1;
     return `<circle cx="${x}" cy="252" r="${ultimo ? 9 : 7}" fill="${ultimo ? t.destaque2 : t.destaque}" stroke="${t.cartao}" stroke-width="3"/>
-  <text x="${x}" y="236" text-anchor="${i === 0 ? 'start' : ultimo ? 'end' : 'middle'}" font-family="${FONTE}" font-size="14" font-weight="700" fill="${t.texto}">${d}</text>
   <text x="${x}" y="284" text-anchor="${i === 0 ? 'start' : ultimo ? 'end' : 'middle'}" font-family="${FONTE}" font-size="13" fill="${t.suave}">${esc(txt)}</text>`;
   }).join('\n  ')}
 </svg>`;
